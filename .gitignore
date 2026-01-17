@@ -1,1 +1,11 @@
+# Raw data (never commit)
 data/*
+*.nc
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+venv/
