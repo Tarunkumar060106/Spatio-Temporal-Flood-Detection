@@ -5,7 +5,7 @@ from bs4 import BeautifulSoup
 BASE_URL = "https://www.ncei.noaa.gov/data/precipitation-persiann/access"
 OUT_ROOT = "data/raw/D1_meteorological/persiann_cdr"
 
-START_YEAR = 2020
+START_YEAR = 2023
 END_YEAR   = 2024   # change later (e.g. 1983–2024)
 
 os.makedirs(OUT_ROOT, exist_ok=True)
